@@ -1,6 +1,6 @@
 CI/CD com Github Actions (Cypress) - Continuaçao
 - ✅ criar projeto cypress - com IA
-- subir no github
-- conectar com o cypress cloud
+- ✅ subir no github
+- conectar com o cypress cloud - 89420836-27c0-48a9-a329-7b983e8bc665
 - criar pipeline
 - executar 
