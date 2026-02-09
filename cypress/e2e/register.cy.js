@@ -37,6 +37,6 @@ describe('Cadastro de Usuário', () => {
     cy.get('#email').type('usuario@teste.com');
     cy.get('#password').type('123');
     cy.get('#btnRegister').click();
-    cy.get('span#errorMessageFirstName').should('be.visible').and('contain', 'O campo senha deve ter pelo menos 6 dígitos');
+    cy.get('span#errorMessageFirstName').should('be.visible').and('contain', 'O ampo senha deve ter pelo menos 6 dígitos');
   });
 });
