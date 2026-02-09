@@ -1,0 +1,18 @@
+name: Regressivo Qazando # nome da pipe
+on: # momomento vai ser executada
+    pull_request:
+        branches: [main]
+jobs: # o job de execuçao
+    cypress-run:
+        runs-on: ubuntu-latest
+
+        steps: # os passos para rodar o projeto
+            - name: Clonar o projeto
+              uses: actions/checkout@v6
+
+            - name: Cypress runs-on
+              uses: cypress-io/github-action@v7
+              with:
+                record: true
+              env: 
+                CYPRESS_RECORD_KEY: 89420836-27c0-48a9-a329-7b983e8bc665
